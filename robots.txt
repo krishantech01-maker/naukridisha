@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://krishantech01-maker.github.io/naukridisha/sitemap.xml
