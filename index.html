@@ -674,10 +674,6 @@ a.dl{text-decoration:none}
 <body>
 
 <div class="tricolour" aria-hidden="true"></div>
-<div class="ticker"><div class="wrap">
-  <span class="dot">LAST DATE TODAY</span>
-  <span class="msg" id="tickerMsg">IPPB Cyber Security Expert &nbsp;•&nbsp; Tomorrow, 26 Dec: J&amp;K Bank Apprentice 614, NHPC Engineer 205 &nbsp;•&nbsp; UKSSSC Constable last date extended to 30 Dec</span>
-</div></div>
 
 <header><div class="wrap">
   <div class="head">
@@ -693,8 +689,6 @@ a.dl{text-decoration:none}
         <button type="button" id="langEn" aria-pressed="true">EN</button>
         <button type="button" id="langHi" aria-pressed="false">हिंदी</button>
       </div>
-      <span class="updated"><i aria-hidden="true"></i><span id="updatedLabel">Daily auto-update ON</span></span>
-      <button class="saved-btn" id="savedBtn" type="button">★ Saved (0)</button>
     </div>
   </div>
   <nav aria-label="Main">
@@ -704,7 +698,6 @@ a.dl{text-decoration:none}
     <a href="#col-result">Result</a>
     <a href="#col-admit">Admit Card</a>
     <a href="#col-key">Answer Key</a>
-    <a href="#auto-update">🔄 Auto-Update</a>
     <a href="#rajasthan">Rajasthan</a>
     <a href="#tools">Form Tools</a>
     <a href="#contact">✈ Telegram Contact</a>
@@ -771,29 +764,6 @@ a.dl{text-decoration:none}
     <button type="button" class="q-psu" data-quickcat="psu"><span class="qm" aria-hidden="true">⚙</span><span><b>PSU / Engineer</b><small>BHEL, NHPC, GATE</small></span></button>
   </div>
 
-  <section id="auto-update">
-    <div class="auto">
-      <div class="sec-head" style="margin-bottom:4px">
-        <div class="sec-ic" aria-hidden="true">🔄</div>
-        <div><h2>Daily Auto-Update — on the live site, you do nothing</h2><p>The system is ready: as soon as a new job or result is released, it will appear on the site automatically</p></div>
-      </div>
-      <div class="auto-grid">
-        <div class="auto-card"><span><i class="live-dot" aria-hidden="true"></i>SYSTEM STATUS</span><b>System Ready ✓</b><small>Updates are checked every morning</small></div>
-        <div class="auto-card"><span>LATEST DATA</span><b id="autoLastCheck">25 December 2026</b><small>Date of the latest update</small></div>
-        <div class="auto-card"><span>NEXT UPDATE CHECK</span><b id="autoNext">Every morning at 6:00</b><small id="autoCountdown">Countdown running…</small></div>
-        <div class="auto-card"><span>SEPARATE PAGES CREATED</span><b id="autoPages">–</b><small>On the live site, each one will get a real Google page</small></div>
-      </div>
-      <div class="pipe">
-        <div><span class="pn">1</span><b>Official site check</b><p>Every morning, official websites like SSC, IBPS, Railway and Police boards will be checked automatically.</p></div>
-        <div><span class="pn">2</span><b>New job detected</b><p>Posts, qualification, last date and the official link will be picked up automatically and added to the list.</p></div>
-        <div><span class="pn">3</span><b>A separate page is created automatically</b><p>Every job will get its own page — like “UP Police Constable Online Form” — so that when students search for it on Google, your site appears.</p></div>
-        <div><span class="pn">4</span><b>Google is notified</b><p>The new page is added to the sitemap and Google is pinged, and closed jobs are removed automatically.</p></div>
-      </div>
-      <b>These official websites will be checked every day:</b>
-      <div class="src-row" id="autoSources"></div>
-      <p class="auto-note">Information on this page is as of 25 December 2026. The date, last-date countdown, ticker and removal of closed jobs happen automatically. Always verify details on the official website before applying.</p>
-    </div>
-  </section>
 
   <section aria-label="Last dates are near">
     <div class="sec-head">
@@ -1028,7 +998,6 @@ a.dl{text-decoration:none}
 var LANG="en";
 function L(en,hi){return LANG==="hi"?hi:en;}
 var HI={
-"LAST DATE TODAY":"आज अंतिम तिथि",
 "Government jobs in simple English — clear and direct":"सरकारी नौकरियाँ आसान भाषा में — साफ़ और सीधी",
 "Main":"मुख्य मेनू",
 "Latest Jobs":"ताज़ा भर्तियाँ",
@@ -1037,7 +1006,6 @@ var HI={
 "Result":"रिज़ल्ट",
 "Admit Card":"एडमिट कार्ड",
 "Answer Key":"आंसर की",
-"🔄 Auto-Update":"🔄 ऑटो-अपडेट",
 "Rajasthan":"राजस्थान",
 "Form Tools":"फॉर्म टूल्स",
 "✈ Telegram Contact":"✈ टेलीग्राम संपर्क",
@@ -1076,28 +1044,11 @@ var HI={
 "Diploma / B.Tech":"डिप्लोमा / B.Tech",
 "Engineering":"इंजीनियरिंग",
 "Postgraduate":"पोस्टग्रेजुएट",
-"Daily Auto-Update — on the live site, you do nothing":"रोज़ ऑटो-अपडेट — लाइव साइट पर तुम्हें कुछ नहीं करना",
-"The system is ready: as soon as a new job or result is released, it will appear on the site automatically":"सिस्टम तैयार है: जैसे ही नई भर्ती या रिज़ल्ट आएगा, वह साइट पर अपने आप आ जाएगा",
-"SYSTEM STATUS":"सिस्टम की स्थिति",
-"System Ready ✓":"सिस्टम तैयार ✓",
 "Updates are checked every morning":"अपडेट रोज़ सुबह जाँचे जाते हैं",
-"LATEST DATA":"ताज़ा डेटा",
-"Date of the latest update":"ताज़ा अपडेट की तिथि",
-"NEXT UPDATE CHECK":"अगली अपडेट जाँच",
-"Every morning at 6:00":"रोज़ सुबह 6:00 बजे",
-"Countdown running…":"काउंटडाउन चल रहा है…",
-"SEPARATE PAGES CREATED":"अलग पेज बन गए",
-"On the live site, each one will get a real Google page":"लाइव साइट पर हर भर्ती को असली Google पेज मिलेगा",
-"Official site check":"आधिकारिक साइट की जाँच",
 "Every morning, official websites like SSC, IBPS, Railway and Police boards will be checked automatically.":"रोज़ सुबह SSC, IBPS, रेलवे और पुलिस बोर्ड जैसी आधिकारिक वेबसाइटें अपने आप जाँची जाएँगी।",
-"New job detected":"नई भर्ती पकड़ी गई",
 "Posts, qualification, last date and the official link will be picked up automatically and added to the list.":"पद, योग्यता, अंतिम तिथि और आधिकारिक लिंक अपने आप उठाकर लिस्ट में जोड़ दिए जाएँगे।",
-"A separate page is created automatically":"अलग पेज अपने आप बनता है",
 "Every job will get its own page — like “UP Police Constable Online Form” — so that when students search for it on Google, your site appears.":"हर भर्ती का अपना पेज बनेगा — जैसे “UP Police Constable Online Form” — ताकि छात्र Google पर खोजे तो तुम्हारी साइट आए।",
-"Google is notified":"Google को सूचना जाती है",
 "The new page is added to the sitemap and Google is pinged, and closed jobs are removed automatically.":"नया पेज साइटमैप में जुड़ता है, Google को पिंग जाता है और बंद भर्तियाँ अपने आप हट जाती हैं।",
-"These official websites will be checked every day:":"ये आधिकारिक वेबसाइटें रोज़ जाँची जाएँगी:",
-"Information on this page is as of 25 December 2026. The date, last-date countdown, ticker and removal of closed jobs happen automatically. Always verify details on the official website before applying.":"साफ़ बात: यह 25 दिसंबर 2026 के डेटा वाला प्रीव्यू है। इस पेज पर तिथि, काउंटडाउन, टिकर और बंद भर्तियों का हटना पहले से अपने आप होता है। लाइव वेबसाइट पर यही सिस्टम रोज़ सुबह सर्वर पर चलेगा — तब नई भर्तियाँ सच में बिना तुम्हारे कुछ किए साइट पर आ जाएँगी।",
 "Last dates are near":"अंतिम तिथियाँ पास हैं",
 "Fill these forms first, the rest later — tap a card to open the full details":"पहले ये फॉर्म भरो, बाकी बाद में — पूरी जानकारी के लिए कार्ड पर टैप करो",
 "Sort:":"क्रम:",
@@ -1318,9 +1269,9 @@ var SPECIAL={
 /* static-text capture for the language toggle (dynamic areas excluded) */
 var STATIC_TEXT=[],STATIC_ATTR=[];
 (function captureStatic(){
-  var skip="#tickerMsg,#updatedLabel,#savedBtn,#statJobs,#statPosts,#jobCount,#updSummary,"+
+  var skip="#statJobs,#statPosts,#jobCount,#updSummary,"+
     "#autoLastCheck,#autoPages,#autoCountdown,#seoCount,#eligResults,#jobGrid,#deadlines,"+
-    "#updateCols,#updTabs,#sitemapList,#autoSources,#detailView,#sheetBody";
+    "#updateCols,#updTabs,#sitemapList,#detailView,#sheetBody";
   var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null,false);
   var node;
   while(node=walker.nextNode()){
@@ -1463,7 +1414,6 @@ function render(){
       '</div></article>';
   }).join("");
   var n=Object.keys(state.saved).length;
-  document.getElementById("savedBtn").textContent=L("★ Saved ("+n+")","★ सेव किए ("+n+")");
 }
 function renderDeadlines(){
   var soon=JOBS.filter(function(j){var d=daysLeft(j);return j.status==="open"&&d!==null&&d>=0&&d<=7;})
@@ -1539,7 +1489,6 @@ function goSaved(){
   document.querySelector('[data-tab="saved"]').click();
   document.getElementById("jobs").scrollIntoView({behavior:"smooth"});
 }
-document.getElementById("savedBtn").addEventListener("click",goSaved);
 document.getElementById("savedBtnMobile").addEventListener("click",goSaved);
 document.querySelectorAll("[data-quickcat]").forEach(function(b){
   b.addEventListener("click",function(){
@@ -1921,37 +1870,6 @@ window.addEventListener("hashchange",route);
 /* ===== Daily auto-update engine (date/countdown/expiry are automatic on this page) ===== */
 var autoTimer=null;
 function initAuto(){
-  var now=new Date();
-  var todayStr=now.getDate()+" "+L(MONTH_EN_FULL[now.getMonth()],MONTH_HI_FULL[now.getMonth()])+" "+now.getFullYear();
-  document.getElementById("updatedLabel").textContent=
-    L("Data: 25 December 2026 • Today: "+todayStr,"डेटा: 25 दिसंबर 2026 • आज: "+todayStr);
-  document.getElementById("autoLastCheck").textContent=L("25 December 2026","25 दिसंबर 2026");
-  document.getElementById("autoPages").textContent=L(JOBS.length+" pages",JOBS.length+" पेज");
-  var seen={},src=[];
-  JOBS.concat(RESULTS,ADMIT,KEYS).forEach(function(x){
-    var d=x.site||x[3]; if(d&&!seen[d]){seen[d]=1;src.push(d);} });
-  document.getElementById("autoSources").innerHTML=src.slice(0,18).map(function(d){
-    return '<span>'+d+'</span>';}).join("")+'<span>'+tr("+ more official sites")+'</span>';
-  function tick(){
-    var n=new Date(),next=new Date(n);next.setHours(6,0,0,0);
-    if(next<=n)next.setDate(next.getDate()+1);
-    var diff=next-n,h=Math.floor(diff/3600000),mi=Math.floor(diff%3600000/60000),se=Math.floor(diff%60000/1000);
-    document.getElementById("autoCountdown").textContent=
-      L("Next check on the live site in "+h+" hours "+mi+" minutes "+se+" seconds",
-        "अगली अपडेट जाँच "+h+" घंटे "+mi+" मिनट "+se+" सेकंड में");
-  }
-  tick();if(!autoTimer)autoTimer=setInterval(tick,1000);
-  var soon=JOBS.filter(function(j){var d=daysLeft(j);return j.status==="open"&&d!==null&&d>=0;})
-    .sort(function(a,b){return a.last<b.last?-1:1;}).slice(0,3);
-  if(soon.length){
-    document.getElementById("tickerMsg").textContent=soon.map(function(j){
-      var d=daysLeft(j);
-      var pre=d===0?L("Last date today: ","आज अंतिम तिथि: ")
-        :d===1?L("Last date tomorrow: ","कल अंतिम तिथि: ")
-        :L("Last date in "+d+" days: ",d+" दिन में अंतिम तिथि: ");
-      return pre+j.title+" ("+j.posts.toLocaleString("en-IN")+L(" posts)"," पद)");
-    }).join("  •  ");
-  }
   document.getElementById("sitemapList").innerHTML=JOBS.map(function(j){
     return '<a href="'+jobUrl(j)+'"><b>'+j.title+L(" Online Form 2026"," ऑनलाइन फॉर्म 2026")+'</b><span>'+
       L("Live URL will be: naukridisha.in/job/","लाइव URL होगा: naukridisha.in/job/")+jobSlug(j)+'</span></a>';
