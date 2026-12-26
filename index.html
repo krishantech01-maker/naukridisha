@@ -1234,7 +1234,8 @@ var ELIG={
 15:["10th","12th","graduate","iti","btech","pg"],16:["12th","graduate","btech","pg"],
 17:["graduate","btech","pg"],18:["graduate","btech","pg"],
 19:["12th","graduate","btech","pg"],20:["btech","pg"],21:["iti","graduate","btech","pg"],
-22:["graduate","btech","pg"],23:["iti"],24:["graduate","btech","pg"],25:["btech"]};
+22:["graduate","btech","pg"],23:["iti"],24:["graduate","btech","pg"],25:["btech"],
+26:["graduate","btech","pg"],27:["graduate","btech","pg"],28:["iti"],29:["graduate","btech","pg"]};
 var SPECIAL={
 4:["GATE score is required — selection is through GATE, no separate exam","GATE स्कोर ज़रूरी है — चयन GATE से होगा, अलग परीक्षा नहीं"],
 8:["Sports achievement is required along with the qualification","योग्यता के साथ खेल उपलब्धि भी ज़रूरी है"],
@@ -1297,7 +1298,7 @@ document.getElementById("langHi").addEventListener("click",function(){setLang("h
 
 var JOBS=[
  {id:1,title:"UKSSSC Constable Recruitment",org:"Uttarakhand SSSC",cat:"police",qual:["12th"],posts:1684,last:"2026-12-30",qualText:"12th pass",status:"open",note:"The form has reopened and the last date is extended to 30 December. Corrections can be made from 31 Dec to 2 Jan.",site:"sssc.uk.gov.in",url:"https://sssc.uk.gov.in/"},
- {id:2,title:"IPPB Cyber Security Expert",org:"India Post Payments Bank",cat:"bank",qual:["technical"],posts:7,last:"2026-12-25",qualText:"B.E. / B.Tech",status:"open",note:"Only 7 posts, meant for candidates with a technical background.",site:"ippbonline.bank.in",url:"https://ippbonline.bank.in/"},
+ {id:2,title:"IPPB Cyber Security Expert",org:"India Post Payments Bank",cat:"bank",qual:["technical"],posts:7,last:"2026-12-25",qualText:"B.E. / B.Tech",status:"closed",note:"Only 7 posts, meant for candidates with a technical background.",site:"ippbonline.bank.in",url:"https://ippbonline.bank.in/"},
  {id:3,title:"J&K Bank Apprentice",org:"Jammu & Kashmir Bank",cat:"bank",qual:["graduate"],posts:614,last:"2026-12-26",qualText:"Graduate",status:"open",note:"A good chance to enter banking, for graduates.",site:"jkbank.com",url:"https://www.jkbank.com/"},
  {id:4,title:"NHPC Trainee Engineer",org:"NHPC Limited",cat:"psu",qual:["technical"],posts:205,last:"2026-12-26",qualText:"B.E./B.Tech + GATE score",status:"open",note:"Selection is through GATE score, there is no separate exam.",site:"nhpcindia.com",url:"https://www.nhpcindia.com/welcome/job"},
  {id:5,title:"Indian Coast Guard Assistant Commandant",org:"Indian Coast Guard",cat:"police",qual:["graduate","technical"],posts:170,last:"2026-12-27",qualText:"Graduate / Engineering",status:"open",note:"This is an officer-level post, so do check the physical standards.",site:"joinindiancoastguard.cdac.in",url:"https://joinindiancoastguard.cdac.in/"},
@@ -1320,7 +1321,11 @@ var JOBS=[
  {id:22,title:"UKSSSC Graduate Level Recruitment",org:"Uttarakhand SSSC",cat:"state",qual:["graduate"],posts:293,last:"2027-01-01",qualText:"Graduate",status:"open",note:"Group C posts for graduate candidates from Uttarakhand.",site:"sssc.uk.gov.in",url:"https://sssc.uk.gov.in/"},
  {id:23,title:"DRDO ARDE Apprentice",org:"DRDO — ARDE, Pune",cat:"psu",qual:["technical"],posts:67,last:"2027-01-01",qualText:"ITI (trade-wise)",status:"open",note:"An apprentice training opportunity in a defence research lab for ITI-pass candidates.",site:"drdo.gov.in",url:"https://www.drdo.gov.in/"},
  {id:24,title:"IPPB Junior Associate / Assistant Manager",org:"India Post Payments Bank",cat:"bank",qual:["graduate"],posts:285,last:"2027-01-10",qualText:"Graduate (deputation basis)",status:"open",note:"176 Junior Associate + 109 Assistant Manager. This is on deputation — only for government/PSU employees, freshers cannot apply.",site:"ippbonline.bank.in",url:"https://ippbonline.bank.in/"},
- {id:25,title:"UKSSSC Diploma Level Recruitment",org:"Uttarakhand SSSC",cat:"state",qual:["technical"],posts:186,last:"2027-01-07",qualText:"Diploma (Engineering)",status:"open",note:"Technical posts in Uttarakhand for diploma holders.",site:"sssc.uk.gov.in",url:"https://sssc.uk.gov.in/"}
+ {id:25,title:"UKSSSC Diploma Level Recruitment",org:"Uttarakhand SSSC",cat:"state",qual:["technical"],posts:186,last:"2027-01-07",qualText:"Diploma (Engineering)",status:"open",note:"Technical posts in Uttarakhand for diploma holders.",site:"sssc.uk.gov.in",url:"https://sssc.uk.gov.in/"},
+ {id:26,title:"MPPSC State Service Exam 2027",org:"Madhya Pradesh PSC",cat:"state",qual:["graduate"],posts:361,last:"2027-01-08",qualText:"Graduate",status:"open",isNew:1,note:"Form opens 26 December. Prelims on 7 February 2027. Apply on MPOnline / MPPSC official site only.",site:"mppsc.mp.gov.in",url:"https://mppsc.mp.gov.in/"},
+ {id:27,title:"UIIC Assistant Recruitment",org:"United India Insurance Company",cat:"bank",qual:["graduate"],posts:400,last:"2027-01-14",qualText:"Graduate",status:"open",isNew:1,note:"Form opens 26 December. 51 posts are for Rajasthan. You can apply for only one state.",site:"uiic.co.in",url:"https://uiic.co.in/"},
+ {id:28,title:"Western Railway Act Apprentice",org:"Railway Recruitment Cell, Western Railway",cat:"railway",qual:["10th","technical"],posts:6473,last:"2027-01-23",qualText:"10th + ITI",status:"open",isNew:1,note:"6,473 apprentice training slots — the biggest opening right now for 10th + ITI candidates. This is training, not a permanent job.",site:"rrc-wr.com",url:"https://www.rrc-wr.com/"},
+ {id:29,title:"NABARD Grade A Assistant Manager",org:"NABARD",cat:"bank",qual:["graduate"],posts:158,last:"2027-01-11",qualText:"Graduate (60% marks)",status:"open",isNew:1,note:"Officer-level bank post. Prelims on 1 February 2027, so start preparing with the form.",site:"nabard.org",url:"https://www.nabard.org/"}
 ];
 var CAT_LABEL={bank:"Bank",railway:"Railway",police:"Police / Defence",state:"State / SSC",psu:"PSU / Engineer"};
 var state={tab:"open",qual:"all",cat:"all",q:"",sort:"date",saved:{}};
@@ -1537,9 +1542,10 @@ document.querySelectorAll("[data-footinfo]").forEach(function(b){
 });
 
 var RESULTS=[
- ["SSC GD Constable — PET/PST Result","24 Dec 2026 • 47,295 shortlisted for DME/DV","https://ssc.gov.in/","ssc.gov.in",1],
- ["APSSB CSLE Written Result","24 Dec 2026 • Arunachal Pradesh","https://apssb.nic.in/","apssb.nic.in",1],
- ["UPSC CDS II Result","24 Dec 2026","https://upsc.gov.in/","upsc.gov.in",1],
+ ["SSC MTS / Havaldar Identity Verification Slot","25 Dec 2026 • Choose slot by 2 Jan • Verification 4–9 Jan","https://ssc.gov.in/","ssc.gov.in",1],
+ ["SSC GD Constable — PET/PST Result","24 Dec 2026 • 47,295 shortlisted for DME/DV","https://ssc.gov.in/","ssc.gov.in",0],
+ ["APSSB CSLE Written Result","24 Dec 2026 • Arunachal Pradesh","https://apssb.nic.in/","apssb.nic.in",0],
+ ["UPSC CDS II Result","24 Dec 2026","https://upsc.gov.in/","upsc.gov.in",0],
  ["ESIC Kalaburagi Faculty Final Result","24 Dec 2026 • Walk-in selection","https://www.esic.gov.in/recruitments","esic.gov.in",0],
  ["SSC Stenographer Grade C & D Result","23 Dec 2026 • 24,410 qualified for the skill test","https://ssc.gov.in/","ssc.gov.in",0],
  ["IBPS Clerk Prelims Scorecard","23 Dec 2026 • 11,663 posts • Mains 27 Dec","https://www.ibps.in/","ibps.in",0],
@@ -1584,7 +1590,7 @@ var ADMIT=[
  ["IBPS SO Interview Call Letter","Download until 24 Dec","https://www.ibps.in/","ibps.in",0]
 ];
 var KEYS=[
- ["APSSB CSLE Answer Key","21 Dec 2026","https://apssb.nic.in/","apssb.nic.in",1],
+ ["APSSB CSLE Answer Key","21 Dec 2026","https://apssb.nic.in/","apssb.nic.in",0],
  ["RPSC Special Education Lecturer Model Answer Key","Objections until 24 Dec","https://rpsc.rajasthan.gov.in/","rpsc.rajasthan.gov.in",1],
  ["TGPSC AEE Electrical Answer Key","18 Dec 2026 • Telangana","https://www.tgpsc.gov.in/","tgpsc.gov.in",0],
  ["SSC CPO SI Paper-I Answer Key","15 Dec 2026 • Objections until 18 Dec, ₹50/question","https://ssc.gov.in/","ssc.gov.in",0],
@@ -1661,7 +1667,7 @@ function renderUpdates(){
     .sort(function(a,b){return a.last<b.last?-1:1;});
   var forms=openJobs.map(function(j){
     return {title:j.title,meta:j.posts.toLocaleString("en-IN")+L(" posts • "," पद • ")+qText(j),
-      tileMeta:"Last date "+fmtDate(j.last),url:jobUrl(j),domain:j.site,isNew:false,
+      tileMeta:"Last date "+fmtDate(j.last),url:jobUrl(j),domain:j.site,isNew:!!j.isNew,
       days:daysLeft(j),officialUrl:j.url,officialDomain:j.site};
   });
   var totalPosts=openJobs.reduce(function(a,j){return a+j.posts;},0);
